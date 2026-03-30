@@ -1,0 +1,82 @@
+{
+  "frontalloben": {
+    "name": "Frontalloben",
+    "subtitle": "\"Chefen\"",
+    "color": "#e07b54",
+    "description": "Frontalloben är hjärnans exekutiva centrum. Här sker planering och beslutsfattande, social inhibering (att hålla tillbaka impulser), arbetsminne och motorisk kontroll. Längst fram sitter prefrontalcortex – den mest \"mänskliga\" delen av hjärnan – som mognar fullt ut först vid ~25 års ålder.",
+    "aiConnection": "Liknar AI:ns planeringsförmåga och beslutsalgoritmer.",
+    "meshNames": ["frontal", "frontal_lobe", "frontalloben", "Frontal_Lobe", "Brain_Lobe_Front"]
+  },
+  "prefrontalcortex": {
+    "name": "Prefrontalcortex",
+    "subtitle": "\"Det mänskliga centret\"",
+    "color": "#e8955e",
+    "description": "Den mest \"mänskliga\" delen av hjärnan. Här planerar vi, resonerar abstrakt och utövar självkontroll. Prefrontalcortex mognar inte fullt förrän vid ungefär 25 års ålder – vilket förklarar varför tonåringar ibland tar mer impulsiva beslut.",
+    "aiConnection": "Parallell till AI:ns resoneringsmoduler och planering med lång tidshorisont.",
+    "meshNames": ["prefrontal", "prefrontal_cortex", "PFC", "PreFrontal"]
+  },
+  "parietalloben": {
+    "name": "Parietalloben",
+    "subtitle": "\"Navigatören\"",
+    "color": "#6ab0c7",
+    "description": "Sitter i den övre bakre delen och hanterar somatosensorisk bearbetning (känsel, tryck, temperatur, smärta), rumslig orientering samt matematiskt och visuell-spatial tänkande. Innehåller den berömda homunculus – en \"karta\" av kroppen.",
+    "aiConnection": "Liknar rumsliga AI-system och sensorfusion i robotik.",
+    "meshNames": ["parietal", "parietal_lobe", "Parietal_Lobe", "Brain_Lobe_Parietal"]
+  },
+  "temporalloben": {
+    "name": "Temporalloben",
+    "subtitle": "\"Tolken\"",
+    "color": "#7ec8a0",
+    "description": "Sitter vid sidan av huvudet, ovanför öronen. Hanterar hörsel, språkförståelse (Wernickes area), ansiktsigenkänning och minnesbildning. Hippocampus ligger djupt inne i temporalloben.",
+    "aiConnection": "Liknar NLP-modeller för språkförståelse och ansiktsigenkänning i datorseende.",
+    "meshNames": ["temporal", "temporal_lobe", "Temporal_Lobe", "Brain_Lobe_Temporal"]
+  },
+  "occipitalloben": {
+    "name": "Occipitalloben",
+    "subtitle": "\"Ögat\"",
+    "color": "#a78fd4",
+    "description": "Sitter längst bak och ägnar sig helt åt visuell bearbetning. Trots att den är den minsta loben hanterar den enorma mängder visuell information. Innehåller synbarken (V1, V2, V4).",
+    "aiConnection": "Direkt parallell till Convolutional Neural Networks (CNN) för bildanalys.",
+    "meshNames": ["occipital", "occipital_lobe", "Occipital_Lobe", "Brain_Lobe_Occipital"]
+  },
+  "amygdala": {
+    "name": "Amygdala",
+    "subtitle": "\"Alarmet\"",
+    "color": "#e05c5c",
+    "description": "Mandelformad struktur i tinningloben. Specialiserad på att detektera hot och fara. Kan trigga kroppens \"fight or flight\"-respons på millisekunder – snabbare än den medvetna hjärnan hinner reagera. Därför hoppar du till vid en plötslig rörelse innan du förstår vad det var.",
+    "aiConnection": "Liknar prioriteringssystem och riskbedömning i AI – men saknar verkliga känslor.",
+    "meshNames": ["amygdala", "Amygdala", "Amygdala_L", "Amygdala_R"]
+  },
+  "hippocampus": {
+    "name": "Hippocampus",
+    "subtitle": "\"Minnesbildaren\"",
+    "color": "#f0c040",
+    "description": "Formad som en sjöhäst. Avgörande för att bilda nya minnen – omvandlar korttidsminnen till långtidsminnen (konsolidering, delvis under sömn). Det berömda fallet H.M. visade att utan hippocampus kan man inte bilda nya långtidsminnen. Londontaxiförare har mätbart större hippocampus.",
+    "aiConnection": "Liknar minnessystem i AI, som vektordatabaser och episodiskt minne i LLM:er.",
+    "meshNames": ["hippocampus", "Hippocampus", "Hippocampus_L", "Hippocampus_R"]
+  },
+  "cerebellum": {
+    "name": "Cerebellum (Lillhjärnan)",
+    "subtitle": "\"Koordinatorn\"",
+    "color": "#5b9bd5",
+    "description": "Sitter under storhjärnan bak i skallen och innehåller fler neuroner än resten av hjärnan tillsammans! Hanterar finmotorik och koordination, balans samt procedurell inlärning – att göra saker \"automatiskt\" som att cykla eller skriva på tangentbord.",
+    "aiConnection": "Liknar optimeringsalgoritmer och motorstyrning i robotik och reinforcement learning.",
+    "meshNames": ["cerebellum", "Cerebellum", "lillhjarnan", "Brain_Cerebellum"]
+  },
+  "hjarnstammen": {
+    "name": "Hjärnstammen",
+    "subtitle": "\"Autopiloten\"",
+    "color": "#b07d4a",
+    "description": "Kopplar hjärnan till ryggmärgen och styr livsviktiga autonoma funktioner: andning, hjärtslag, blodtryck och sömnrytm. Dessa processer pågår utan medveten kontroll – din kropp sköter sig själv.",
+    "aiConnection": "Liknar ett operativsystemets kärna – grundläggande processer som alltid körs i bakgrunden.",
+    "meshNames": ["brainstem", "brain_stem", "hjarnstammen", "BrainStem", "Brain_Stem"]
+  },
+  "corpuscallosum": {
+    "name": "Corpus Callosum",
+    "subtitle": "\"Bryggan\"",
+    "color": "#c0a0d0",
+    "description": "En tjock bunt nervfibrer som förbinder hjärnans vänstra och högra halvdel och möjliggör kommunikation mellan dem. Utan corpus callosum fungerar de två halvorna isolerat från varandra.",
+    "aiConnection": "Liknar nätverkskommunikation och parallell bearbetning i distribuerade AI-system.",
+    "meshNames": ["corpus_callosum", "corpuscallosum", "CorpusCallosum", "Corpus_Callosum"]
+  }
+}
